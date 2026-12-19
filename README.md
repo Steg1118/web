@@ -1,8 +1,6 @@
 # Sean Grant Portfolio
 
-**Live:** https://steg1118.github.io/web/
-
-My career portfolio: a React 19 + React Router single-page app built with Vite and deployed to GitHub Pages, with a working contact form.
+My career portfolio: a React 19 + React Router single-page app built with Vite (deployable to GitHub Pages), with a working contact form.
 
 - **Frontend:** React 19, React Router 7, Vite 7, ESLint
 - **Contact API (production):** Cloudflare Worker + D1, with email notifications through Resend (`worker/`)
